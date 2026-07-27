@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+    <link rel="StyleSheet" href="StyleSheet1.css">
+    
+</head>
+<body>
+
+    <nav>
+        <a href="HTMLPage1.html">Home</a>
+        <a href="HTMLPage1.html">Contact Me</a>
+    </nav>
+
+    <h1>Contact Me</h1>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Full Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label>Country:</label><br>
+        <input type="text" id="country"><br><br>
+
+        <label>Comments:</label><br>
+        <textarea id="comments" rows="5"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+function validateForm() {
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let country = document.getElementById("country").value;
+    let comments = document.getElementById("comments").value;
+
+    if (name === "" || email === "" || country === "" || comments === "") {
+        alert("Please fill in all fields.");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return false;
+}
+    </script>
+
+</body>
+</html>
